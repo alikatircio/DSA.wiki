@@ -8,3 +8,6 @@
   * In array we can add only declared type of element. But in arrayList it does not.
   * `int[] array = {1,2,3,"a"}` it is not possible
   * `ArrayList arrayList = new ArrayList(Arrays.asList(1, 2, 3, "a"));` it is possible
+- Performance
+  * ArrayList is slower than arrays due to the overhead of resizing and additional methods
+  * Array performance is better than ArrayList
