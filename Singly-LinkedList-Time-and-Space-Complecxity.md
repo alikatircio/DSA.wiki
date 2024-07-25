@@ -5,4 +5,4 @@
 | Searching         | O(N)            | O(1)             |
 | Traversing        | O(N)            | O(1)             |
 | Deleting Node     | O(N)            | O(1)             |
-| Delete LinkedList | O(N)            | O(1)             |
+| Delete LinkedList | O(1)            | O(1)             |
